@@ -1,0 +1,19 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .logo {
+      fill: #000000;
+    }
+    @media (prefers-color-scheme: dark) {
+      .logo {
+        fill: #ffffff;
+      }
+    }
+  </style>
+  <g class="logo">
+    <path d="M0 0 L0 200 L40 200 L40 40 L160 40 L160 200 L200 200 L200 0 Z" />
+    <path d="M240 0 L240 40 L320 40 L320 200 L360 200 L360 40 L440 40 L440 0 Z" />
+    <path d="M480 0 L480 200 L520 200 L520 0 Z" />
+    <path d="M560 0 L560 200 L600 200 L600 40 L720 40 L720 200 L760 200 L760 0 Z" />
+    <path d="M800 0 L1000 0 L1000 40 L840 40 L840 80 L1000 80 L1000 200 L800 200 L800 160 L960 160 L960 120 L800 120 Z" />
+  </g>
+</svg>
